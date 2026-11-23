@@ -36,3 +36,5 @@ s = {3, 5, 7, 88, 23}
 #     print(s)
 s.add(5)
 print(s)
+listte = [23,4,45,23,12,111,44,66]
+print(listte[-2])
