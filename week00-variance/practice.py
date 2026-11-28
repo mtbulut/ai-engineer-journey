@@ -38,3 +38,12 @@ s.add(5)
 print(s)
 listte = [23,4,45,23,12,111,44,66]
 print(listte[-2])
+
+memet = {3, 4, 5}
+print(memet)
+
+def calculate_variance(df):
+    df["variance"] = df["actual"] - df["budget"]
+    df["variance_pct"] = (df["variance"] / df["budget"] * 100).round(1)
+    return df
+print(df)
